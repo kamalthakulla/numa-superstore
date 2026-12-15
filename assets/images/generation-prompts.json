@@ -1,0 +1,13 @@
+{
+  "generation": "Built-in image_gen tool",
+  "promptTemplate": "Photorealistic studio catalogue product photograph, centered full product with generous margins, near-white background, soft diffused light and natural shadow. No text, brands, people, props or watermark.",
+  "subjects": {
+    "smartphone": "a dark navy modern smartphone shown upright at a three-quarter angle, screen and rear camera visible through one front and one rear view of the same phone",
+    "laptop": "one slim silver laptop open at a three-quarter angle with a plain deep blue screen",
+    "t_shirt": "one plain cobalt blue short-sleeved cotton T-shirt, neatly arranged front view",
+    "headphones": "one pair of black wireless over-ear headphones, three-quarter angle",
+    "coffee_maker": "one compact black and stainless-steel drip coffee maker with a glass carafe",
+    "chair": "one modern light oak chair with an oatmeal fabric seat, three-quarter angle"
+  },
+  "logo": "Code-rendered blue shopping bag with white bag and N monogram, extending the existing blue shopping-bag motif."
+}
